@@ -1,7 +1,7 @@
-# Hexo 博客导航
+## Hexo 博客导航
 
-名字 | 链接
---- | ---
-lmintlcx | https://www.lmintlcx.com
-测试 | this is a test page
-我是小七
+大家可以编辑Wiki把自己的网站加上去. 按照已有的格式在后面加上网站名称和链接即可. 
+
+网站名称 | 描述 | 链接
+--- | --- | ---
+lmintlcx | 个人的自留地| https://www.lmintlcx.com
