@@ -1,2 +1,1 @@
-11
-我是小七
+https://github.com/lmintlcx/bb/wiki/BlogBook
