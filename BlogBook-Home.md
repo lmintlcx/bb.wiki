@@ -14,3 +14,4 @@ BlogBook，简称BB，独立博客聚合导航。无论是Hexo、WordPress还是
 003  |谨献给孤独长日   | 个人独立博客，用于写作分享|[Link](http://artinhuang.com/)| [ArtinHuang](https://github.com/ArtinHuang)
 004  |云淡风轻   | 一个安静的角落|[Link](http://ioliu.cn/)| [Nine](https://github.com/enin)
 005  |KingName   | 给时光以生命|[Link](http://kingname.info/)| [kingname](https://github.com/kingname)
+005  |Sai   | Sai|[Link](https://saiisai.github.io/)| [kingname](https://github.com/saiisai)
