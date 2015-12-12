@@ -17,4 +17,4 @@ BlogBook，简称BB，独立博客聚合导航。无论是Hexo、WordPress还是
 006  |Sai   | Sai for Internet|[Link](https://saiisai.github.io/)| [saiisai](https://github.com/saiisai)
 007  |Panoramic Wide|换你的一个微笑|[Link](https://blog.heiyew.xyz/)| [heiyew](https://github.com/lanstar2)
 008  |Meta World|可 变 世 界|[Link](https://metaworld.top)| [marionette-curtain](https://github.com/marionette-curtain)
-009  |Orange Planet | 一个芬兰留学妹子的辛酸史 | [Link](https://orangeprogramming.com) | [chen-zhi](https://github.com/chen-zhi)
+009  |Orange Planet | 一个芬兰留学妹子的辛酸史 | [Link](http://orangeprogramming.com) | [chen-zhi](http://github.com/chen-zhi)
