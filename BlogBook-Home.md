@@ -15,4 +15,5 @@ BlogBook，简称BB，独立博客聚合导航。无论是Hexo、WordPress还是
 004  |云淡风轻   | 一个安静的角落|[Link](http://ioliu.cn/)| [Nine](https://github.com/Eary)
 005  |KingName   | 给时光以生命|[Link](http://kingname.info/)| [kingname](https://github.com/kingname)
 006  |Sai   | Sai for Internet|[Link](https://saiisai.github.io/)| [saiisai](https://github.com/saiisai)
-007  |Panoramic Wide|换你的一个微笑|[Link](https://blog.heiyew.xyz/)| [saiisai](https://github.com/lanstar2)
+007  |Panoramic Wide|换你的一个微笑|[Link](https://blog.heiyew.xyz/)| [heiyew](https://github.com/lanstar2)
+008  |Meta World|可 变 世 界|[Link](https://metaworld.top)| [marionette-curtain](https://github.com/marionette-curtain)
