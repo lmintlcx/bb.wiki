@@ -1,9 +1,9 @@
-BlogBook，简称BB，独立博客聚合导航。无论是Hexo、WordPress还是Octopress、Jekyll、Pelican，我们都欢迎那些仍旧热爱写作和心得分享的独立博客的博主们遵照相关格式编辑本项目wiki，链接博客网址，打破“孤岛效应”，加强彼此交流和成长。
+BlogBook ，简称`BB ，独立博客聚合导航。无论是[Hexo](https://hexo.io)、[WordPress](https://wordpress.org/) 还是 [Octopress](http://octopress.org/)、[Jekyll](http://jekyllrb.com/)、[Pelican](http://blog.getpelican.com/)，我们都欢迎那些仍旧热爱写作和心得分享的独立博客的博主们遵照相关格式编辑本项目 `wiki`，链接博客网址，打破“孤岛效应”，加强彼此交流和成长。
 ## 温馨提示：
 
-1. 请不要恶意编辑wiki，请做一个有节操的Bloger。
-2. Github wiki编辑支持Markdown语法，嫌麻烦的童鞋请善用Ctrl+C&V替换大法。
-3. 独立博客清单排序目前以添加时间先后为准，添加后也不要忘记友情star了哦~
+1. 请不要恶意编辑 wiki ，请做一个有节操的 Bloger。
+2. `Github wiki` 编辑支持 `Markdown` 语法，嫌麻烦的童鞋请善用 `Ctrl+C&V` 替换大法。
+3. 独立博客清单排序目前以添加时间先后为准，添加后也不要忘记友情 `star` 了哦~
 
 ### 独立博客清单
 
