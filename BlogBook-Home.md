@@ -19,3 +19,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 008  |Meta World|可 变 世 界|[Link](https://metaworld.top)| [marionette-curtain](https://github.com/marionette-curtain)
 009  |Orange Planet | 一个芬兰留学妹子的辛酸史 | [Link](http://orangeprogramming.com) | [chen-zhi](http://github.com/chen-zhi)
 010  |青春样 | yangzj1992's blog | [Link](http://qcyoung.com) | [yangzj1992](https://github.com/yangzj1992)
+011  |Sergio's blog | 日常及学习记录 | [Link](http://zhengbuqian.me) | [zhengbuqian](https://github.com/zhengbuqian)
