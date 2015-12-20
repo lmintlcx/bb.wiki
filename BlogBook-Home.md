@@ -9,6 +9,7 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 
 序号 | 网站名称 | 描述 | 博客地址 | Github Follow|
 ---  |:---:      | :---: | :---: | :---:
+000  |威登之城 | Write down the life| [Link](https://napolin.cn)| [nApolin](https://github.com/napolin)
 001  |lmintlcx | 个人的自留地| [Link](https://www.lmintlcx.com)| [lmintlcx](https://github.com/lmintlcx)
 002  |Rehack   | 睿客网|[Link](http://www.rehack.cn/)| [codesboy](https://github.com/codesboy)
 003  |谨献给孤独长日   | 一只单身汪的日常吐槽|[Link](http://artinhuang.com/)| [ArtinHuang](https://github.com/ArtinHuang)
