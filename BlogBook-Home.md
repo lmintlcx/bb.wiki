@@ -23,3 +23,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 011  |Sergio's blog | 日常及学习记录 | [Link](http://zhengbuqian.me) | [zhengbuqian](https://github.com/zhengbuqian)
 012  |LC、Blog | My little Blog | [Link](http://l-c.pw) | [Namesr](https://github.com/namesr)
 013  |Tornado's blog| 蘑菇园的小蘑菇 | [Link](http://blog.caiyuyu.net/) | [Tornado](https://github.com/yinyizhixian)
+014  |ThinerZQ's Blog|写写画画，走走停停|[Link](http://thinerzq.me) |[ThinerZQ](https://github.com/ThinerZQ)
