@@ -26,3 +26,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 014  |ThinerZQ's Blog|写写画画，走走停停|[Link](http://thinerzq.me) |[ThinerZQ](https://github.com/ThinerZQ)
 015  |碎碎念ZWS |记录代码，记录人生|[Link](http://zhuweisheng.com.cn) |[nooldey](https://github.com/nooldey)
 016  |黄卯卯的小站|种树少年安静地折腾电脑的地方|[Link](http://huangjinyuan.xyz) |[Hansen1997](https://github.com/Hansen1997)
+017  |大懒虫|大懒虫的懒惰世界|[Link](http://liangwenhao.xyz) |[大懒虫](https://github.com/wenhaoliang)
