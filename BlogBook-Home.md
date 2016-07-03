@@ -17,7 +17,7 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 005  |KingName   | 给时光以生命|[Link](http://kingname.info/)| [kingname](https://github.com/kingname)
 006  |Sai   | Sai for Internet|[Link](https://saiisai.github.io/)| [saiisai](https://github.com/saiisai)
 007  |Panoramic Wide|换你的一个微笑|[Link](https://blog.heiyew.xyz/)| [heiyew](https://github.com/lanstar2)
-008  |Meta World|可 变 世 界|[Link](https://metaworld.top)| [marionette-curtain](https://github.com/marionette-curtain)
+008  |Meta World|可 变 世 界|[Link](http://metaworld.top)| [marionette-curtain](https://github.com/marionette-curtain)
 009  |Orange Planet | 一个芬兰留学妹子的辛酸史 | [Link](http://orangeprogramming.com) | [chen-zhi](http://github.com/chen-zhi)
 010  |青春样 | yangzj1992's blog | [Link](http://qcyoung.com) | [yangzj1992](https://github.com/yangzj1992)
 011  |Sergio's blog | 日常及学习记录 | [Link](http://zhengbuqian.me) | [zhengbuqian](https://github.com/zhengbuqian)
