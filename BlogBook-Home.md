@@ -30,3 +30,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 018  |ChangingFond|没技术，爱折腾|[Link](http://fangchengjin.cn) |[fangchengjin](https://github.com/changingfond)
 019  |LaoQiRen|爱生活，爱技术|[link](http://luoxia520.com)|[laoqiren](https://github.com/laoqiren)
 020  |得未曾有|粗缯大布裹生涯，腹有诗书耍流氓|[得未曾有](http://www.bd7iwd.com)|[BD7IWD](https://github.com/bd7iwd)
+021  |德坤|阳光洒肩头，仿佛自由人！|[德坤](https://Dexia.github.io)
