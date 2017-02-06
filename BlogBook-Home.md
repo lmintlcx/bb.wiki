@@ -33,3 +33,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 021  |德坤|阳光洒肩头，仿佛自由人！|[德坤](https://Dexia.github.io)|[Dexia](https://github.com/Dexia)
 022  |linux48|linux48|[link](https://linux48.com/)|[koy1619](https://github.com/koy1619)
 023  |Potato Online|Patrick Young's Life and Program-Thinking|[Link](https://kmahyyg.cf)|[kmahyyg](https://github.com/kmahyyg)
+024  |朱润石的技术博客|Do not stop thinking|[Link](http://zhurunshi.com)|[zhurunshi](https://github.com/zhurunshi)
