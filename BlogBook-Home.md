@@ -13,7 +13,7 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 001  |lmintlcx | 个人的自留地| [Link](https://www.lmintlcx.com)| [lmintlcx](https://github.com/lmintlcx)
 002  |Rehack   | 睿客网|[Link](http://www.rehack.cn/)| [codesboy](https://github.com/codesboy)
 003  |Artin's Blog   | 日常吐槽|[Link](http://artinhuang.com/)| [ArtinHuang](https://github.com/ArtinHuang)
-004  |云淡风轻   | 一个安静的角落|[Link](http://ioliu.cn/)| [Nine](https://github.com/Eary)
+004  |云淡风轻   | 一个安静的角落|[Link](http://ioliu.cn/)| [Nine](https://github.com/xcss)
 005  |KingName   | 给时光以生命|[Link](http://kingname.info/)| [kingname](https://github.com/kingname)
 006  |Sai   | Sai for Internet|[Link](https://saiisai.github.io/)| [saiisai](https://github.com/saiisai)
 007  |Panoramic Wide|换你的一个微笑|[Link](https://blog.heiyew.xyz/)| [heiyew](https://github.com/lanstar2)
