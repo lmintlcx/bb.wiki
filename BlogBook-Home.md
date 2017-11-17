@@ -38,4 +38,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 026  |OvO| 做一个默默无闻的人| [Link](http://www.ovoi.tk)| [OvOi](https://github.com/ovoi)
 027  |箫声远|一个Coder的洞箫世界| [Link](http://thqy39.coding.me/)| [thqy39](https://github.com/thqy39)
 028  |小刚不萌的博客|喜欢新奇事物的普通人| [Link](http://www.xiaoganghm.club/)| [xiaogangHM](https://github.com/xiaogangHM)
-029  |最初的墨|每天进步一点点| [Link](http://www.clul.club/)| [yangfanv](https://github.com/yangfanv)
+029  |最初的墨|每天进步一点点| [Link](https://Yfcn.github.io/)| [Yfcn](https://github.com/Yfcn)
