@@ -39,4 +39,5 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 027  |箫声远|一个Coder的洞箫世界| [Link](http://thqy39.coding.me/)| [thqy39](https://github.com/thqy39)
 028  |小刚不萌的博客|喜欢新奇事物的普通人| [Link](http://www.xiaoganghm.club/)| [xiaogangHM](https://github.com/xiaogangHM)
 029  |最初的墨|每天进步一点点| [Link](https://Yfcn.github.io/)| [Yfcn](https://github.com/Yfcn)
-030  |Fancye|Whatever is worth doing is worth doing well.| [Link](https://baininghan.com/)| [baininghan](https://github.com/baininghan)
+030  |Fancye|Whatever is worth doing is worth doing well.| [Link](https://baininghan.com/)| [baininghan](https://github.com/baininghan) 
+031  |Bill Yang|OI与二次元的交汇点|[传送门](http://bill.moe)|[Bill Yang](https://github.com/BillYang2016)
