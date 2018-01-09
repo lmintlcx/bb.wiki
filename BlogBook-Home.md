@@ -41,3 +41,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 029  |最初的墨|每天进步一点点| [Link](https://Yfcn.github.io/)| [Yfcn](https://github.com/Yfcn)
 030  |Fancye|Whatever is worth doing is worth doing well.| [Link](https://baininghan.com/)| [baininghan](https://github.com/baininghan) 
 031  |Bill Yang|OI与二次元的交汇点|[传送门](http://bill.moe)|[Bill Yang](https://github.com/BillYang2016)
+032  |Jamling|静勤居|[传送门](http://www.ieclipse.cn)|[Jamling](https://github.com/Jamling)
