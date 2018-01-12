@@ -43,3 +43,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 031  |Bill Yang|OI与二次元的交汇点|[传送门](http://bill.moe)|[Bill Yang](https://github.com/BillYang2016)
 032  |Jamling|静勤居|[传送门](http://www.ieclipse.cn)|[Jamling](https://github.com/Jamling)
 033  |Kieran|Kieran's Blog[FED/Life]|[Link](https://go.kieran.top)|[Kieran](https://github.com/SuperKieran)
+034  |Kaaaaai|壹拾肆|[Link](http://kaaaaai.cn)|[Kaaaaai](https://github.com/Edison0620)
