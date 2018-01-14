@@ -46,3 +46,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 034  |Kaaaaai|壹拾肆|[Link](http://kaaaaai.cn)|[Kaaaaai](https://github.com/Edison0620)
 035  |马攀博客|If you are going to try,go all the way.|[Link](https://mapan.tech)|[mapann](https://github.com/mapann)
 036  |Torther的小窝|一艺之成，当尽毕生之力|[Link](http://torther.cf)|[Torther](https://github.com/Torther)
+037  |胡博靖的技术博客|小清新IT旅程，为中华之崛起而读书|[Link](http://hubojing.me/)|[胡博靖](https://github.com/hubojing)
