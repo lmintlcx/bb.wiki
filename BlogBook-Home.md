@@ -45,4 +45,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 033  |Kieran|Kieran's Blog[FED/Life]|[Link](https://go.kieran.top)|[Kieran](https://github.com/SuperKieran)
 034  |Kaaaaai|壹拾肆|[Link](http://kaaaaai.cn)|[Kaaaaai](https://github.com/Edison0620)
 035  |马攀博客|If you are going to try,go all the way.|[Link](https://mapan.tech)|[mapann](https://github.com/mapann)
-036  |Torther的小窝|一艺之成，当尽毕生之力|[Link](https://torther.cf)|[Torther](https://github.com/Torther)
+036  |Torther的小窝|一艺之成，当尽毕生之力|[Link](http://torther.cf)|[Torther](https://github.com/Torther)
