@@ -48,4 +48,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 036  |Torther的小窝|一艺之成，当尽毕生之力|[Link](http://torther.cf)|[Torther](https://github.com/Torther)
 037  |胡博靖的技术博客|小清新IT旅程，为中华之崛起而读书|[Link](http://hubojing.me/)|[胡博靖](https://github.com/hubojing)
 038  |雷班纳的日志博客|一切努力都是为了转行卖鞋子|[链克](http://reipanel.xyz/)|[雷班纳](https://github.com/aaaa9990aaaa)
-039  |Monty吴|远方，真的很远|[Link](http://montywu.com/)|[Montywu](https://github.com/monty8800)
+039  |Monty吴|远方，真的很远|[Link](http://montywu.me/)|[Montywu](https://github.com/monty8800)
