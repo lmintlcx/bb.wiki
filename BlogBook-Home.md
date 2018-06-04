@@ -52,3 +52,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 040  |纸条|Python学习与分享|[Link](https://webing.io)|[webing](https://github.com/webingio)
 041  |Rui+|凑热闹的锐|[Link](https://yunrui.online)|[mruirui](https://github.com/yunruios)
 042  |羡辙|blog of wenli zhang|[Link](http://zhangwenli.com/blog/)|[mruirui](https://github.com/Ovilia)
+043  |imKiva|Kiva 的博客|[Link](https://imkiva.com/)|[imkiva](https://github.com/imkiva)
