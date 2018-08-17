@@ -25,7 +25,7 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 013  |Tornado's blog| 蘑菇园的小蘑菇 | [Link](http://blog.caiyuyu.net/) | [Tornado](https://github.com/yinyizhixian)
 014  |ThinerZQ's Blog|写写画画，走走停停|[Link](http://thinerzq.me) |[ThinerZQ](https://github.com/ThinerZQ)
 015  |碎碎念ZWS |记录代码，记录人生|[Link](http://zhuweisheng.com.cn) |[nooldey](https://github.com/nooldey)
-016  |自源自语|种树少年安静地折腾电脑的地方|[Link](http://huangjinyuan.xyz) |[Hansen1997](https://github.com/Hansen1997)
+016  |黄卯卯的小站|种树少年安静地折腾电脑的地方|[Link](http://huangjinyuan.xyz) |[Hansen1997](https://github.com/Hansen1997)
 017  |大懒虫|大懒虫的懒惰世界|[Link](http://liangwenhao.cn) |[wenhaoliang](https://github.com/wenhaoliang)
 018  |ChangingFond|没技术，爱折腾|[Link](http://fangchengjin.cn) |[fangchengjin](https://github.com/changingfond)
 019  |LaoQiRen|爱生活，爱技术|[link](http://luoxia520.com)|[laoqiren](https://github.com/laoqiren)
