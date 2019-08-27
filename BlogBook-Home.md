@@ -53,7 +53,7 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 041  |Rui+|凑热闹的锐|[Link](https://yunrui.online)|[mruirui](https://github.com/yunruios)
 042  |羡辙|blog of wenli zhang|[Link](http://zhangwenli.com/blog/)|[mruirui](https://github.com/Ovilia)
 043  |imKiva|Kiva 的博客|[Link](https://imkiva.com/)|[imkiva](https://github.com/imkiva)
-044  |秦莫天|听她说博客|[Link](https://www.xfcter.cn/)|[sodmelody](https://github.com/sodmelody)
+044  |秦莫天|Try's博客|[Link](https://www.issce.cn/)|[sodmelody](https://github.com/sodmelody)
 045  |oatiz|oatiz 的博客|[Link](http://oatiz.me/)|[oatiz](https://github.com/oatiz)
 046  |Lee's Space Station|Machine Learning, Deep Learning, Data Science and Always Learning|[Link](https://alanlee.fun/)|[secsilm](https://github.com/secsilm)
 047  |萧爽楼|关注计算机视觉、个人管理和泛互联网话题|[Link](https://blog.ddlee.cn/)|[ddlee96](https://github.com/ddlee96)
