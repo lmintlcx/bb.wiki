@@ -58,7 +58,8 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 046  |Lee's Space Station|Machine Learning, Deep Learning, Data Science and Always Learning|[Link](https://alanlee.fun/)|[secsilm](https://github.com/secsilm)
 047  |萧爽楼|关注计算机视觉、个人管理和泛互联网话题|[Link](https://blog.ddlee.cn/)|[ddlee96](https://github.com/ddlee96)
 048  |影留|偶尔读书|[Link](https://leftshadow.com/)|[cyleft](https://github.com/cyleft)
-049  |风车王国|大数据/可视数据挖掘/机|[发射](https://www.whereareyou.site/)|[WrongTurn](https://github.com/TianZonglin)
+049  |TZLoop's Blog| 我 爱 鲁 初 雪 |[羞射](https://www.zonelyn.com)|[WrongTurn](https://github.com/TianZonglin)
 050  |明月登楼的博客|草根博客站长|[link](https://www.imydl.com)
 051  |运维学习笔记|明月运维学习笔记分享博客|[link](https://www.imydl.tech)
 052  |啊哈呵嗨❀|热爱前端和全栈的大三开发者|[Aha!](https://gylidian.js.org)|[gylidian](https://github.com/gylidian)
+053  
