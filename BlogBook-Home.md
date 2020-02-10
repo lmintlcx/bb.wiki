@@ -63,4 +63,5 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 051  |运维学习笔记|明月运维学习笔记分享博客|[link](https://www.imydl.tech)
 052  |啊哈呵嗨❀|热爱前端和全栈的大三开发者|[Aha!](https://gylidian.js.org)|[gylidian](https://github.com/gylidian)
 053  |XJJ's Lab|XJJ的实验室|[xjj.pub](https://xjj.pub)|[mivinci](https://github.com/mivinci)
+054  |Bboysoul's Blog|Bboysoul's Blog|[bboy.app](https://bboy.app)|[bboysoulcn](https://github.com/bboysoulcn)
 
