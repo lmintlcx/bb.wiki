@@ -65,3 +65,4 @@ BlogBook ，简称`BB` ，独立博客聚合导航。无论是[Hexo](https://hex
 053  |XJJ's Lab|XJJ的实验室|[xjj.pub](https://xjj.pub)|[mivinci](https://github.com/mivinci)
 054  |Bboysoul's Blog|Bboysoul's Blog|[bboy.app](https://bboy.app)|[bboysoulcn](https://github.com/bboysoulcn)
 055  |BrandAD未来品牌|关注新消费品牌、DTC品牌的数字媒体平台|[BrandAD未来品牌](https://brandad.com.cn)|[pchychan](https://github.com/pchychan)
+056  |Moby的技术博客|技术、备忘录、区块链以及日常问题解决，希望通过对技术的应用，能够为日常生活带来一些附加价值|[Moby的技术博客](https://isfalse.pro)|
